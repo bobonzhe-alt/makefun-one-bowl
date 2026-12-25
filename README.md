@@ -4,7 +4,14 @@
 [![rank](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/bobonzhe-alt/makefun-one-bowl/rank.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
 [![reward](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/bobonzhe-alt/makefun-one-bowl/reward.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
 
-A five-minute high-protein snack bowl in one line.
+One bowl, five minutes, high protein: tuna mashed with Greek yogurt,
+mustard, pickles and chili crisp, folded with boiled egg and cucumber,
+finished with cheddar, all in a single entry line.
+
+## How it works
+
+`main.ts` holds the entry line, writes it to `/output/entry.txt` when
+that folder is writable, and always prints it to stdout.
 
 ## Run it
 
